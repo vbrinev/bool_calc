@@ -1,0 +1,15 @@
+PROJECT_NAME           = "bool_calc"
+PROJECT_NUMBER         = 1.0.0
+PROJECT_BRIEF          = "Калькулятор булевых выражений"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = bool_calc_lib.h bool_calc_lib.c bool_calc.c
+RECURSIVE              = NO
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+EXTRACT_ALL            = NO
+EXTRACT_STATIC         = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+QUIET                  = YES
+WARNINGS               = YES
+HTML_OUTPUT            = html
+HAVE_DOT               = NO
